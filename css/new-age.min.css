@@ -62,4 +62,10 @@
 
 									.azm-whatsapp { background: #59ac23; }
                                   
-                   
+                   					.align-ver{
+
+                   						display: flex;
+    									justify-content: center;
+    									align-content: center;
+    									flex-direction: column;
+                   					}
