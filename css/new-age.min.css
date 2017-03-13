@@ -15,6 +15,18 @@
                                	 color:  #6E2B77 ;
                                	 border-color: #FFF
                                }
+
+                               .down{
+									background-color: none;
+									border: none;
+                               		opacity: 0.5;
+                               		border-radius: 50%;
+                               		position: fixed;
+                               		z-index: 3;
+                               		bottom: 0px;
+                               		right: 0px;
+                               		color: #FFF;
+                               }
 				
 				.fa-facebook-messenger{
                                    width: 47px;
