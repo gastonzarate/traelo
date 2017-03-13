@@ -9,7 +9,12 @@
 								 src: url('font/HelveticaNeueLTStdLt.otf');
 								 font-weight: bold;
 								}
-                               
+
+                               .btn-hover:hover{
+                               	 background-color: #FFF ;
+                               	 color:  #6E2B77 ;
+                               	 border-color: #FFF
+                               }
 				
 				.fa-facebook-messenger{
                                    width: 47px;
