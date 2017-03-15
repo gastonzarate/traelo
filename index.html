@@ -17,8 +17,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="author" content="">
     <meta name="keywords" content="Traélo, PedidosOnline, Delivery, Personal Shopper, Asistente Personal," />
     <link rel="icon" type="image/png" href="img/favicon.png" />
-
-
+	
     <title>Traélo | Pedí Online, Nosotros Te Lo Llevamos En Minutos.</title>
 
 
@@ -258,6 +257,54 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- Theme JavaScript -->
     <script src="js/new-age.min.js"></script>
+
+	<style>
+		#map{
+			height: 100%;
+		}
+	</style>
+
+	<div id="map"></div>
+
+
+    <script>
+	// This example creates a simple polygon representing the Bermuda Triangle. Note
+	// that the code specifies only three LatLng coordinates for the polygon. The
+	// API automatically draws a stroke connecting the last LatLng back to the first
+	// LatLng.
+
+	function initMap() {
+	  var map = new google.maps.Map(document.getElementById('map'), {
+	    zoom: 15,
+	    center: {lat: -31.423954, lng: -64.184483},
+	    mapTypeId: google.maps.MapTypeId.TERRAIN
+	  });
+
+	  // Define the LatLng coordinates for the polygon's path. Note that there's
+	  // no need to specify the final coordinates to complete the polygon, because
+	  // The Google Maps JavaScript API will automatically draw the closing side.
+	  var triangleCoords = [
+	    {lat: -31.428660, lng: -64.184794},
+	    {lat: -31.424161, lng: -64.175713},
+	    {lat: -31.420174, lng: -64.190036},
+        {lat: -31.425586, lng: -64.193981},
+		{lat: -31.428660, lng: -64.184794},
+	  ];
+
+	  var bermudaTriangle = new google.maps.Polygon({
+	    paths: triangleCoords,
+	    strokeColor: '#FF0000',
+	    strokeOpacity: 0.8,
+	    strokeWeight: 3,
+	    fillColor: '#FF0000',
+	    fillOpacity: 0.35
+	  });
+	  bermudaTriangle.setMap(map);
+	}
+    </script>
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyC5Dct44J2WBOHMILC6RoN2DMubljUcLIY&callback=initMap"
+  type="text/javascript"></script>
+
 
 </body>
 
