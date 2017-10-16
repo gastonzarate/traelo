@@ -3,11 +3,16 @@
 
 <head>
  <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-NTC66TB');</script>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-100008851-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
 <!-- End Google Tag Manager --> 
 
  <meta charset="utf-8">
@@ -141,7 +146,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="container">
             <div class="row">
                 <div class="col-md-8 col-md-offset-2">
-                    <h2 class="section-heading" style="color: #333;">¿Cómo podemos servirte?</h2>
+                    <h2 class="section-heading" style="color: #333; font-weight: 300;">¿Cómo podemos servirte?</h2>
                     <p style="color: #333;">Pedílo ahora mismo, nosotros te lo llevamos en minutos.<br class="hidden-xs hidden-sm"> Desde un pequeño antojo, hasta la compra del mes!</p>
                     <strong><p style="color: #333; ">Hacé tu pedido ahora:</p></strong>
                     <div class="badges ">
@@ -149,15 +154,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                            <i class="fa fa-facebook-messenger "></i> 
                            Pedir por Messenger
                         </a>
-                    	<a href="whatsapp://send?phone=543516756177&text=Hola%20Traélo,%20quiero%20hacer%20un%20pedido!" class="btn azm-social azm-btn azm-whatsapp" style="text-transform:none; font-family: 'helvetica', sans-serif; ">
+                    	<a href="whatsapp://send?phone=543516756177&text=Hola%20Traélo,%20quiero%20hacer%20un%20pedido!" class="btn azm-social azm-btn azm-whatsapp hidden-lg hidden-md" style="text-transform:none; font-family: 'helvetica', sans-serif; ">
 	  							<i class="fa fa-whatsapp"></i>
-								<span class="hidden-lg hidden-md">
+								<span>
 	  								Pedir por WhatsApp&nbsp
 	  							</span> 
-	  							<span class="hidden-xs hidden-sm">
+						</a>
+
+						<a class="btn azm-social azm-btn azm-whatsapp hidden-xs hidden-sm" style="text-transform:none; font-family: 'helvetica', sans-serif; ">
+	  							<i class="fa fa-whatsapp"></i>
+	  							<span>
 	  								+549 351 675 6177&nbsp
 	  							</span>
 						</a>
+
 				    </div>
                 </div>
             </div>
