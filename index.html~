@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <!-- Google Tag Manager -->
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-100008851-1', 'auto');
+  ga('send', 'pageview');
+
+</script>
+<!-- End Google Tag Manager --> 
+
+ <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Pedí online todo lo que necesités, desde un pequeño antojo, hasta la compra del mes. Pedí tus productos favoritos de forma fácil, rápida y segura. " />
+    <meta name="author" content="">
+    <meta name="keywords" content="Traélo, PedidosOnline, Delivery, Personal Shopper, Asistente Personal," />
+    <link rel="icon" type="image/png" href="img/favicon.png" />
+	
+    <title>Traélo | Pedí Online, Nosotros Te Lo Llevamos En Minutos.</title>
+
+
+    <meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:site" content="@Traelovers" />
+	<meta name="twitter:title" content="Todo lo que necesitás! " />
+	<meta name="twitter:description" content="Pedílo online, te lo llevamos en minutos. Desde un pequeño antojo, hasta la compra del mes." />
+	<meta name="twitter:image" content="http://www.traelo.co/img/traelo-pedi-online.jpg" />
+	<meta name="twitter:creator" content="Traelo">
+
+    <meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Todo lo que necesitás! " />
+	<meta property="og:description" content="Pedílo online, te lo llevamos en minutos. Desde un pequeño antojo, hasta la compra del mes." />
+	<meta property="og:site_name" content="Pedí online todo lo que necesités en cada momento de tu día. Desde un pequeño antojo, hasta la compra del mes, te lo llevamos en minutos. #traelovers" />
+	<meta property="og:url" content="http://www.traelo.co" />
+	<meta property="og:image" content="img/traelo-pedi-online.jpg" />
+	<meta property="og:image:secure_url" content="img/traelo-pedi-online.jpg" />
+					
+    <!-- Bootstrap Core CSS -->
+    <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/font-awesome/css/font-awesome.min.css">
+
+    <!-- Custom Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Lato" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Catamaran:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Muli" rel="stylesheet">
+
+
+    <!-- Plugin CSS -->
+    <link rel="stylesheet" href="lib/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="lib/simple-line-icons/css/simple-line-icons.css">
+    <link rel="stylesheet" href="lib/device-mockups/device-mockups.min.css">
+
+    <!-- Theme CSS -->
+    <link href="css/new-age.min.css" rel="stylesheet">
+	
+		<link href="http://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.9/themes/blitzer/jquery-ui.css"
+ 	rel="stylesheet" type="text/css" />
+
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body id="page-top">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NTC66TB"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+    <nav id="mainNav" class="navbar navbar-default navbar-fixed-top">
+        <div class="container">
+            <!-- Brand and toggle get grouped for better mobile display -->
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                    <span class="sr-only">Toggle navigation</span> Menu <i class="fa fa-bars"></i>
+                </button>
+                <a class="navbar-brand page-scroll" href="#page-top">Traélo</a>
+            </div>
+
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                <ul class="nav navbar-nav navbar-right">
+                    <li>
+                        <a class="page-scroll" href="#download">Pedir</a>
+                    </li>
+                    <li>
+                        <a class="page-scroll" href="#features">¿Cómo Funciona?</a>
+                    </li>
+                    
+                </ul>
+            </div>
+            <!-- /.navbar-collapse -->
+        </div>
+        <!-- /.container-fluid -->
+    </nav>
+	<header>
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-7">
+                    <div class="header-content">
+                        <div class="header-content-inner">
+                            <h1>Traélo es todo lo que necesitás en cada momento de tu día!</h1>
+							
+                            <div style="margin-bottom:10px;"><small><a id="btnShow">¡Ahora disponible en Nueva Cordoba!</a></small></div>
+                            
+                            </br>
+
+                            <a href="#download" class="btn btn-outline btn-xl page-scroll btn-hover">Iniciar Pedido</a>
+                        </div>
+                    </div>
+                </div>
+               <!-- <button class="down">
+                	<span class="glyphicon glyphicon-chevron-down "></span>
+    			</button> -->
+                <div class="col-sm-5">
+                    <div class="device-container">
+                        <div class="device-mockup iphone6_plus portrait white">
+                            <div class="device">
+                                <div class="screen">
+                                    <!-- Demo image for screen mockup, you can put an image here, some HTML, an animation, video, or anything else! -->
+                                    <img src="img/demo-screen-1.jpg" class="img-responsive" alt="">
+                                </div>
+                                <div class="button">
+                                    <!-- You can hook the "home button" to some JavaScript events or just remove it -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="download" class="download bg-primary text-center align-ver" style="height: 100%;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 col-md-offset-2">
+                    <h2 class="section-heading" style="color: #333; font-weight: 300;">¿Cómo podemos servirte?</h2>
+                    <p style="color: #333;">Pedílo ahora mismo, nosotros te lo llevamos en minutos.<br class="hidden-xs hidden-sm"> Desde un pequeño antojo, hasta la compra del mes!</p>
+                    <strong><p style="color: #333; ">Hacé tu pedido ahora:</p></strong>
+                    <div class="badges ">
+                    	<a href="https://www.messenger.com/t/1076739462383833" class="btn azm-social azm-btn azm-google" style="text-transform:none; font-family: 'helvetica', sans-serif; ">                           
+                           <i class="fa fa-facebook-messenger "></i> 
+                           Pedir por Messenger
+                        </a>
+                    	<a href="whatsapp://send?phone=543516756177&text=Hola%20Traélo,%20quiero%20hacer%20un%20pedido!" class="btn azm-social azm-btn azm-whatsapp hidden-lg hidden-md" style="text-transform:none; font-family: 'helvetica', sans-serif; ">
+	  							<i class="fa fa-whatsapp"></i>
+								<span>
+	  								Pedir por WhatsApp&nbsp
+	  							</span> 
+						</a>
+
+						<a class="btn azm-social azm-btn azm-whatsapp hidden-xs hidden-sm" style="text-transform:none; font-family: 'helvetica', sans-serif; ">
+	  							<i class="fa fa-whatsapp"></i>
+	  							<span>
+	  								+549 351 675 6177&nbsp
+	  							</span>
+						</a>
+
+				    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="features" class="features">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <div class="section-heading">
+                        <h2>¿Cómo funciona?</h2>
+                        <hr>
+                    </div>
+                </div>
+            </div>
+            <div class="row" >
+    	        <div class="col-sm-5">
+                    <div class="device-container" style="max-height: 80% !important;">
+                        <div class="device-mockup iphone6_plus portrait white">
+                            <div class="device">
+                                <div class="screen">
+                                    <!-- Demo image for screen mockup, you can put an image here, some HTML, an animation, video, or anything else! -->
+                                    <img src="img/demo-screen.jpg" class="img-responsive" alt="">
+                                </div>
+                                <div class="button">
+                                    <!-- You can hook the "home button" to some JavaScript events or just remove it -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-sm-7">
+                    <div class="container-fluid">
+                        <div class="row">
+                            <div class="col-sm-12 col-md-12 col-lg-12">
+                                <div class="feature-item">
+                                    <i class="fa fa-cart-plus" aria-hidden="true"></i>
+                                    <h3 style="font-weight: bold;">Hacés un pedido y lo confirmás</h3>
+                                    <p class="text-muted">A través de facebook messenger o whatsapp,<br> nos decís qué te hace falta y<br> lo buscamos cerca de donde estés.</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-12 col-md-12 col-lg-12">
+                                <div class="feature-item">
+                                    <i class="fa fa-bicycle" aria-hidden="true"></i>
+                                    <h3 style="font-weight: bold;">Un personal shopper lo compra por vos</h3>
+                                	<p class="text-muted">Una persona confiable de nuestro<br> equipo lo compra rápidamente y al<br> mejor precio posible.</p>
+                                </div>
+                            </div>
+                            <div class="col-sm-12  col-md-12 col-lg-12">
+                                <div class="feature-item">
+                                    <i class="fa fa-handshake-o" aria-hidden="true"></i>
+                                    <h3 style="font-weight: bold;">Lo recibís en minutos en tu casa u oficina</h3>
+                                	<p class="text-muted">En menos de 60 minutos tendrás lo<br> que pediste en el lugar donde nos<br> indiqués hacerlo!</p>
+                                </div>
+                            </div>
+                        </div>
+                            
+                          
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta" style="height: 100%;">
+        <div class="cta-content">
+            <div class="container">
+                <h2>Lo que necesités.<br>En minutos.</h2>
+                <a href="#download" class="btn btn-outline btn-xl page-scroll btn-hover">Pedir Ahora Mismo</a>
+            </div>
+        </div>
+        <div class="overlay"></div>
+    </section>
+
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2017 Traélo. Todos los derechos reservados.</p>
+            <ul class="list-inline">
+              <!--
+                <li>
+                    <a href="#">Privacidad</a>
+                </li>
+                <li>
+                    <a href="#">Terminos y Condiciones</a>
+                </li>
+              -->
+            </ul>
+        </div>
+    </footer>
+	<div id="map-container" class="white-popup mfp-hide">
+		<div id="map"></div>
+	</div>
+    <!-- jQuery -->
+    <script src="lib/jquery/jquery.min.js"></script>
+
+    <!-- Bootstrap Core JavaScript -->
+    <script src="lib/bootstrap/js/bootstrap.min.js"></script>
+
+    <!-- Plugin JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.3/jquery.easing.min.js"></script>
+
+    <!-- Theme JavaScript -->
+    <script src="js/new-age.min.js"></script>
+
+	<div id="dialog" style="display: none">
+	<div id="dvMap" style="height: 380px; width: 580px;">s
+	<script type="text/javascript" src="http://maps.googleapis.com/maps/api/js?key=AIzaSyC5Dct44J2WBOHMILC6RoN2DMubljUcLIY"></script>
+	<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script>
+	<script src="http://ajax.aspnetcdn.com/ajax/jquery.ui/1.8.9/jquery-ui.js" type="text/javascript"></script>
+	<script type="text/javascript">
+	$(function () {
+	    $("#btnShow").click(function () {
+	    	$("#dialog").dialog({
+	            width: 600,
+	            hright: 450,
+	            buttons: {
+	                Cerrar: function () {
+	                    $(this).dialog('close');
+	                }
+	            },
+	            open: function () {
+	            	var map = new google.maps.Map($("#dvMap")[0], {
+					    zoom: 15,
+					    center: {lat: -31.423954, lng: -64.184483},
+					    mapTypeId: google.maps.MapTypeId.TERRAIN
+					  });
+
+					  // Define the LatLng coordinates for the polygon's path. Note that there's
+					  // no need to specify the final coordinates to complete the polygon, because
+					  // The Google Maps JavaScript API will automatically draw the closing side.
+					  var triangleCoords = [
+					    {lat: -31.428660, lng: -64.184794},
+					    {lat: -31.424161, lng: -64.175713},
+					    {lat: -31.420174, lng: -64.190036},
+				        {lat: -31.425586, lng: -64.193981},
+						{lat: -31.428660, lng: -64.184794},
+					  ];
+
+					  var bermudaTriangle = new google.maps.Polygon({
+					    paths: triangleCoords,
+					    strokeColor: '#FF0000',
+					    strokeOpacity: 0.8,
+					    strokeWeight: 3,
+					    fillColor: '#FF0000',
+					    fillOpacity: 0.35
+					  });
+					  bermudaTriangle.setMap(map);
+					}
+	            })
+	        });
+	    });
+	
+	</script>	
+
+</body>
+
+</html>
